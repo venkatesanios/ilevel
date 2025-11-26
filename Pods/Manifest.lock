@@ -1,0 +1,26 @@
+PODS:
+  - CocoaMQTT (2.1.3):
+    - CocoaMQTT/Core (= 2.1.3)
+  - CocoaMQTT/Core (2.1.3):
+    - MqttCocoaAsyncSocket (~> 1.0.8)
+  - MqttCocoaAsyncSocket (1.0.8)
+  - PushNotifications (4.0.0)
+
+DEPENDENCIES:
+  - CocoaMQTT
+  - PushNotifications
+
+SPEC REPOS:
+  trunk:
+    - CocoaMQTT
+    - MqttCocoaAsyncSocket
+    - PushNotifications
+
+SPEC CHECKSUMS:
+  CocoaMQTT: f91421327f100d64374792b96bc9787e983bfe29
+  MqttCocoaAsyncSocket: 77d3b74f76228dd5a05d1f9526eab101d415b30c
+  PushNotifications: 2b2174b28bf48b1fe552686d1f95c53d62a4781d
+
+PODFILE CHECKSUM: e9dcdcf63a59e8c6b0707bbc50d669b99fac1538
+
+COCOAPODS: 1.15.2

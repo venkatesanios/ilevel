@@ -1,0 +1,4 @@
+${PODS_ROOT}/Target Support Files/Pods-iLevel/Pods-iLevel-frameworks.sh
+${BUILT_PRODUCTS_DIR}/CocoaMQTT/CocoaMQTT.framework
+${BUILT_PRODUCTS_DIR}/MqttCocoaAsyncSocket/MqttCocoaAsyncSocket.framework
+${BUILT_PRODUCTS_DIR}/PushNotifications/PushNotifications.framework

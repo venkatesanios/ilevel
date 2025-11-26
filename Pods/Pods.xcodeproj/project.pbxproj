@@ -1,0 +1,1731 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00654254E55F9442494F2093B6375B64 /* CocoaMQTT-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 69061F2D8C6ADCEE414BB4CC7FB820DB /* CocoaMQTT-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		009723EFF10B8CB53693974A02E56545 /* FrameSubAck.swift in Sources */ = {isa = PBXBuildFile; fileRef = E67F26F2007EA36F8559D8A20671EFFE /* FrameSubAck.swift */; };
+		0624D60A9575E92D8B6DF359A8C7E6B4 /* Pods-iLevel-iLevelUITests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 2F3744BCF8024E268ACC1F6CE5093DC6 /* Pods-iLevel-iLevelUITests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		0777B12A121ABCEA7ED8977BEE9E2AD1 /* BeamsTokenProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = C53C0E6E4E502BC1577C3FC9D27C9EE0 /* BeamsTokenProvider.swift */; };
+		078FD2EC4B7D975F8D638475E2803464 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7CB6704A70D55B80A3F7281F31BAE70C /* Foundation.framework */; };
+		07D12A417621097A274A703C4BF8AC93 /* PushNotificationsStatic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63201EADB2DBFAE8403B437114954A29 /* PushNotificationsStatic.swift */; };
+		0E5FDD85C9B370379EDE19E83F749194 /* MGCDAsyncUdpSocket.m in Sources */ = {isa = PBXBuildFile; fileRef = 901BA6DE7069DAEF08029E690D4717A1 /* MGCDAsyncUdpSocket.m */; };
+		0EBEB199E82271CDA506C6C7801CE010 /* CocoaMQTT5.swift in Sources */ = {isa = PBXBuildFile; fileRef = 204CD7E099B409A87DE2897B99820D96 /* CocoaMQTT5.swift */; };
+		0FE914BF592BEEE38C5CCE13F03E5427 /* ServerSyncJobStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68249D8B9149DD1ED4E58F026FCAD14F /* ServerSyncJobStore.swift */; };
+		12E561C968C493A4306654826E39B9CF /* CocoaMQTT5Message.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D463A8887D7A7E3B483EBA575913AC2 /* CocoaMQTT5Message.swift */; };
+		1C30ABEB7C9E5D229BD7CA33CC44AB75 /* PropertyListReadable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 165327797F75481F73939566AB0AA453 /* PropertyListReadable.swift */; };
+		1DE74A290C445C81614D1593D9B13447 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7CB6704A70D55B80A3F7281F31BAE70C /* Foundation.framework */; };
+		218D455F69E0B56721C357705EA9BEB5 /* CocoaMQTTSocket.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FD982ED654FB83D93F2D540C3E8D53F /* CocoaMQTTSocket.swift */; };
+		222F354844C0D1B2FAA963465C4C4B2D /* MqttDecodePubAck.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3AD0AFEF625B57A0CA2259AB96715A3 /* MqttDecodePubAck.swift */; };
+		24651BD9CA6DC5EE657B145CD4E1398C /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7CB6704A70D55B80A3F7281F31BAE70C /* Foundation.framework */; };
+		25ADA4C85B21C94332DB940F85A54594 /* CocoaMQTT-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 31EB009EE14058CF4FA8687213280EAD /* CocoaMQTT-dummy.m */; };
+		28374C407FD965E968601419A1CA3012 /* ServerSyncProcessHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1182243A81A2A494E2B8F416583954FD /* ServerSyncProcessHandler.swift */; };
+		2972F002C0DF99255B64F56FDAB8095A /* FrameUnsubscribe.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40A4B04A48D37A91121976311D01DCCC /* FrameUnsubscribe.swift */; };
+		2B8DBDD28E471C0714D8DAB90477DFB1 /* FramePubRel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAFB1B4C6793787A49F50AC6F361C9FD /* FramePubRel.swift */; };
+		320BA57669BC58B6B6557AFADAC739EE /* MqttDecodePubRec.swift in Sources */ = {isa = PBXBuildFile; fileRef = D61E15E405E027E707321F543AEC5CA4 /* MqttDecodePubRec.swift */; };
+		3968D2BB221FD5E8C4E181B25E08FDBC /* MGCDAsyncSocket.m in Sources */ = {isa = PBXBuildFile; fileRef = 120E0F06DC93EB02C89B3016BA774E79 /* MGCDAsyncSocket.m */; };
+		39BE86E8C70346C255C443AF56E56B21 /* MqttDecodePubRel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF2D5420C3F13ECFD9A8EB71788178CB /* MqttDecodePubRel.swift */; };
+		3A04C81E6FB8BA6563D71CEE177FDD91 /* FramePublish.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04C6D99B917C14EB35C3F792C872DC54 /* FramePublish.swift */; };
+		3D77CCB387DB9B34FE8AFE3037E24DF7 /* CocoaMQTTTimer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E9FC5A98D8F8B925290D3A061AD1468 /* CocoaMQTTTimer.swift */; };
+		3E8DD9B362FF01BDAA87C447C3EB6DB5 /* FramePingResp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87DB2840E7BF678336ADE9BA0EC3775F /* FramePingResp.swift */; };
+		417BC53582FC8CA32DA773AC4C719888 /* InterestValidationError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EFA5CED1AA046C6A7E176EFA53039A0 /* InterestValidationError.swift */; };
+		42DA112E634B352777905DC509556220 /* ServerSyncEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87BCB334B278F950343AD3F726CA73D4 /* ServerSyncEvent.swift */; };
+		43C11F869CDEE1EBC067AA9664256CBD /* CocoaMQTTLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = 223663C88F91084B8856A0AD47AF8A7A /* CocoaMQTTLogger.swift */; };
+		453CF7655BEB9E87CA57D0AFE9EBD8E1 /* MD5.swift in Sources */ = {isa = PBXBuildFile; fileRef = 061257903706296879655E98728BE4F4 /* MD5.swift */; };
+		4A298E16043D9C42611EE0A9DAF87496 /* HTTPMethod.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3FECF25CFB50615E3B54107FC1B0244 /* HTTPMethod.swift */; };
+		4D23B45F887A7894D69BF6508FA4497B /* Pods-iLevelTests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 9A79E9A8A2A4B96D74F7625F339B34CF /* Pods-iLevelTests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		5064C0DB6C38A3B0A25902360B519F33 /* Pods-iLevelTests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 4FDE4BDC69CA30CB5BB1CE03FEEF0BDF /* Pods-iLevelTests-dummy.m */; };
+		543BFBA819D99F4976F1AA438B398691 /* SDK.swift in Sources */ = {isa = PBXBuildFile; fileRef = A250EEE9BBA08AC799D49327E79C82F4 /* SDK.swift */; };
+		575C67219CCE31CA294E9DDC8B88F731 /* PushNotificationsError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BCBC879C757CCD72D2C76175E851AEF /* PushNotificationsError.swift */; };
+		624C6267D857D27F84BA0D68C5CAD2A5 /* SystemVersion.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAB1F9BA05981CE0CC986C55DB0579F0 /* SystemVersion.swift */; };
+		63699F1ED1FC756F8B0346AFB25E9D04 /* MGCDAsyncSocket.h in Headers */ = {isa = PBXBuildFile; fileRef = DF4225BB696F31B031DC317ECAADDFB6 /* MGCDAsyncSocket.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		661E8D6A45CD99486DDF4734016900EF /* FramePubComp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C62431A5C25CAD46C9180CA29447AF5D /* FramePubComp.swift */; };
+		66F6497DB0C4BF7727D3EF3ABE8E1F17 /* FramePingReq.swift in Sources */ = {isa = PBXBuildFile; fileRef = C708890F78B2DFD14BF7C82C0E08D19B /* FramePingReq.swift */; };
+		66F92B22981F85ADB7D5D159DA74D96C /* Device.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05E8FF9222FBCCED2427C31378639930 /* Device.swift */; };
+		69E52FE83F0FA54F9982D205A373CD94 /* TokenProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58CDF09FFB5391E7AC81AEB1E2E1B0D1 /* TokenProvider.swift */; };
+		6E4FFBA8259001DFE516D1E51FD3AB24 /* FrameSubscribe.swift in Sources */ = {isa = PBXBuildFile; fileRef = 337339D49B7844D31C3C7E893306E230 /* FrameSubscribe.swift */; };
+		6E7E0BD3022E3490E8FEE7C01E2AEFF4 /* Register.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD3632BCB34C0738B89C71919E6BBE60 /* Register.swift */; };
+		6F6FA153405086AB0943F48161AF9E68 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7CB6704A70D55B80A3F7281F31BAE70C /* Foundation.framework */; };
+		6FBA586BFBEDC937AD367ABE22CB3A21 /* MqttSubscription.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12CCF5CC95EA905126D4AFBE0B01E3E6 /* MqttSubscription.swift */; };
+		6FEB9C893C39CC54B6CE7FC8A969BEFF /* MqttAuthProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = 936BA7F902195C40B600484834CF65A5 /* MqttAuthProperties.swift */; };
+		73A015D28EC6AEEE4D8F8DCDB9BB5604 /* Token.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03C6540BA619C714F2CB62FD353750DB /* Token.swift */; };
+		7B12E173526F18E63C072EBF9A55DC6F /* MqttPublishProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96F0EC43BAF2C6571E4EFEF2D2EBF341 /* MqttPublishProperties.swift */; };
+		7E42875A822FD94370D895858A5FA1C7 /* MqttDecodeUnsubAck.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B7A2B014F0636BB091FEE6705CD69A9 /* MqttDecodeUnsubAck.swift */; };
+		7ECDE6DED9F75459768AF1AC3E2A112D /* FramePubAck.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4F43A543E0A7C3A08D44BA9810631B0 /* FramePubAck.swift */; };
+		7FCCA42B3E97F213037FB6FE7414B7AB /* CocoaMQTTTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0106CF16741049563166F991E71B160 /* CocoaMQTTTypes.swift */; };
+		800F4297BEFF678729A6D7EFA7E299A6 /* ServerSyncEventHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5586D2D7D79C32FA0D3623FD96D5F99 /* ServerSyncEventHandler.swift */; };
+		8269FFF5638D3DC728AA616A3F750644 /* FramePubRec.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E254731FAA1DB15BAC1BA1DFF9C46E4 /* FramePubRec.swift */; };
+		826CFB3EC9FA64D50CF2EBBA1AE674B7 /* CocoaMQTTReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BF410391B42DBE75F903EC6705D971E /* CocoaMQTTReader.swift */; };
+		83EEBF8C034685403F8E5E6DB80135F3 /* CocoaMQTT.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0BA547EBC45D24D331F6B5D0826E4E1 /* CocoaMQTT.swift */; };
+		8731A33E6471BBDC09182C320F64668C /* Frame.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CDC4E711DD8ECFB83F711F6F14AC8AE /* Frame.swift */; };
+		88E0EB005CD502E31861DE7C6295B492 /* MqttConnectProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = A219079B6188F937E15395E99D89E786 /* MqttConnectProperties.swift */; };
+		89716B83422AD52F8881682E9FE38AF6 /* MultipleInvalidInterestsError.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4982A6E3D9BE5B25CDDA1B1C809EA5D /* MultipleInvalidInterestsError.swift */; };
+		8A57A1A2D37C1DA93638535F277BB87F /* DeviceTokenHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 741C36572EDAE42445E92178B998CD3B /* DeviceTokenHelper.swift */; };
+		8CC03B7AB5641F8C5822EDB5E0EF4F6D /* Encodable+Encode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F3799CB7999D42DEC279598A7F1F186 /* Encodable+Encode.swift */; };
+		8E1E938B2D22ACFA4F963E11F01872C5 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7CB6704A70D55B80A3F7281F31BAE70C /* Foundation.framework */; };
+		8EF854641697A3E76B8F654D80A6A0F3 /* String+HexStringToData.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8ED31DC9D1AF7AA79AC1AB31105417E /* String+HexStringToData.swift */; };
+		8F03432D997CC9FEF47D6C4E74B6C422 /* DeviceStateStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 343857283B87F9B2B9B80754A445EF0E /* DeviceStateStore.swift */; };
+		9532ABD4F3A9CE6ADC12977A15E4CD57 /* AuthData.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5400721E696AB9A4120930DAEF0324C /* AuthData.swift */; };
+		95AFDF146F8C5F15CAE67C96038DE0A2 /* RetryStrategy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07790198056A215CB815B603FD237548 /* RetryStrategy.swift */; };
+		9632A081E09F391E6F0596B44A78E972 /* FeatureFlags.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F7BC879B03B8A3FCC36F2DAEFE3A6A1 /* FeatureFlags.swift */; };
+		98A4A2B3470C787DEE7D80087863F3E5 /* PushNotificationsAPIError.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3D1C5B50EAE0B3E05E35C42E7F38738 /* PushNotificationsAPIError.swift */; };
+		990C88F5D5EEEBA188D47A281B2EE767 /* MqttDecodeSubAck.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56FCAA1A7AE1DDA45CE69132222F8903 /* MqttDecodeSubAck.swift */; };
+		9C1B515128DB8DC9D6151960B8DAB807 /* MqttDecodeConnAck.swift in Sources */ = {isa = PBXBuildFile; fileRef = D613AFA36F3C88775920FF385E3C3A7A /* MqttDecodeConnAck.swift */; };
+		9CFB78ED37250B9D10D360194937DC80 /* MqttDecodePublish.swift in Sources */ = {isa = PBXBuildFile; fileRef = 767234FFD1A512896C0EC091B06FFF2A /* MqttDecodePublish.swift */; };
+		A1DAE94434383475D04185D82C490254 /* Interests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D1273F7D795DAE245B4231DA608AE88 /* Interests.swift */; };
+		A5BCE1B8D95150F504E8E59179820E84 /* MqttCocoaAsyncSocket-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 3CD7EB397BB0AE2C949920FBBD4B887E /* MqttCocoaAsyncSocket-dummy.m */; };
+		A84B0DB1E117E355C0E741369C7702FF /* MGCDAsyncUdpSocket.h in Headers */ = {isa = PBXBuildFile; fileRef = 5CDAD59369A9703AD091A232854704C4 /* MGCDAsyncUdpSocket.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		AB1310F4EAE79A1DE27CCE3D240A9FDC /* CFNetwork.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A6BE90665B4A1053C5FF26D5289CBC83 /* CFNetwork.framework */; };
+		AE61998AB4C06874FA2A3ADB4EBC9E7B /* ServerSyncJob.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59F700F2D383215CC89931A97A37AD87 /* ServerSyncJob.swift */; };
+		B16D68CB8C8FA7E6CF82C2E41C913CF2 /* CocoaMQTTMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 055010A7BDA4BACC067BBACD0605811D /* CocoaMQTTMessage.swift */; };
+		B2C7C25A29B74BCB0066009106CCE8BE /* FrameConnect.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72106D703B636FF5E9385D795705F1D1 /* FrameConnect.swift */; };
+		B65EB61BD9202A367DB243575EE2F021 /* Metadata.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0722CF21E0E2E0D3021B0503329C56F /* Metadata.swift */; };
+		B76EFD397311C9CDACF1738B90BD12BE /* CocoaMQTTStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95ECFCFB0382571AAC2AAA6A8ABF14B1 /* CocoaMQTTStorage.swift */; };
+		B8898EF611BB7FEBA1130EE1163D5176 /* PushNotifications-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = FCB649201704CE60083535407810B976 /* PushNotifications-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B8EE3FEC8A315898CD8F8D564AC3D5EE /* Pods-iLevel-iLevelUITests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = F0BF0049EAA5D31B09CEA0B45A45E35D /* Pods-iLevel-iLevelUITests-dummy.m */; };
+		B9D1B4D9EFB0B12C502F537CB44BCAD4 /* MqttDecodePubComp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EC2E681A01164280653C6FAA2E1F0A7 /* MqttDecodePubComp.swift */; };
+		BA7081956B4EEEFC84F21F775ED93673 /* CocoaMQTTDeliver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A90BA6A61BC72A342A33C4E4DB16617 /* CocoaMQTTDeliver.swift */; };
+		BDB13ABF229AB5844657C237E95169A4 /* Pods-iLevel-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = C9D10683051B633D2E40EF096508E9A2 /* Pods-iLevel-dummy.m */; };
+		C08F75DCA50BC3207C37EEECD6529384 /* Array+CalculateMD5Hash.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81C6F44944CBB8742E3ABB1721397E50 /* Array+CalculateMD5Hash.swift */; };
+		C726918F276CAABECDDEC1DAB3168715 /* PushNotifications-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 3A9AF443F0D7FC746053E589F9B56F5A /* PushNotifications-dummy.m */; };
+		C9A0845FEE86B21D84EFA230E17033E4 /* PushNotificationsNetworkable.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB5B0F03CBC62723133435FA13CDF98E /* PushNotificationsNetworkable.swift */; };
+		CB6A806EA33C2BFE337662D0A00A07D8 /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7ABAB7562D0623DFC2D01E0A09448472 /* Security.framework */; };
+		CE7083949B644D1E56FFB08BE9B14100 /* FrameConnAck.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F628F6E4AD75C65C9980DA4A70113E0 /* FrameConnAck.swift */; };
+		D0134D2AFBD60ED3DF66057E3E5F1A69 /* EventTypeHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1921BFD542AF32BB088B7A1778FD492C /* EventTypeHandler.swift */; };
+		D01B3A5ED72C6890D48332A590EB377A /* MqttCocoaAsyncSocket-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = A2B8D8969342C2AD3B1CD4E2FA4778D7 /* MqttCocoaAsyncSocket-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		D04F3AD9FF887DEB4D65FB1F7260DD50 /* CocoaMQTTProperty.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF58826C3924AE30FC830023EC778D3E /* CocoaMQTTProperty.swift */; };
+		D09343AB34403A9CF842DA3C0D54C05F /* URL+NetworkService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D75FDF828122E6B49B87CCA1A3B28D6 /* URL+NetworkService.swift */; };
+		D2C3F1FDF5A40A4CEE91AC798E55DD02 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7CB6704A70D55B80A3F7281F31BAE70C /* Foundation.framework */; };
+		D3C793F36B31C288320376F48E23BFCE /* RemoteNotificationType.swift in Sources */ = {isa = PBXBuildFile; fileRef = F33FE6BA3F3C47DC435E631658BA93FB /* RemoteNotificationType.swift */; };
+		D518032F593AEB051F2C8CFC2486F69D /* PersistenceConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0838DD78DEAAB841EE00DBC0F9DD4DD1 /* PersistenceConstants.swift */; };
+		D54DC9991515017A1D00ED011CD8911A /* PusherAlreadyRegisteredError.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECEA33131B88E8251E74E312242609E4 /* PusherAlreadyRegisteredError.swift */; };
+		D5E201FD4C92C00FF87D8A1AB5F04816 /* PublishId.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D01E9ED73EFD12C3CD8ED5AE94700C1 /* PublishId.swift */; };
+		DC28646CF4E50A0BB534E1BDB4D083B5 /* CocoaMQTTReasonCode.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7B07947356571C3D3716E06074959C1 /* CocoaMQTTReasonCode.swift */; };
+		DCC7B8379DB52B1D155CB6903341DFD7 /* FrameDisconnect.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8F2A1C9B41B0DFED6F98CFD7336E414 /* FrameDisconnect.swift */; };
+		E2BEA462FA8610B0287E2CA6E7080068 /* NetworkService.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDE345AC09E0B555D0EA4DB5E25DE748 /* NetworkService.swift */; };
+		E334A1CA430D6C8BBCF13EE867E0BE95 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D1853D473340347C9918F50D05CDDA7 /* Constants.swift */; };
+		E8D0DF004430595EE507E4AF6BA48784 /* FrameUnsubAck.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87932E5B37B3A0F080945145DACE8183 /* FrameUnsubAck.swift */; };
+		E99D98B3AB1996A44E6A4ED744409419 /* FrameAuth.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DB67EEA846449D35951EF11CDBDB1B9 /* FrameAuth.swift */; };
+		EA88032025495C400BE8C248A8C8D061 /* ReportEventType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6306A1AFD51B6DB63C98C6895E6AD31F /* ReportEventType.swift */; };
+		F1E00C3D3E759245CCFA4BCBBDEB6659 /* InstanceId.swift in Sources */ = {isa = PBXBuildFile; fileRef = 042418570B2901C4BD8B3DD2507EC62F /* InstanceId.swift */; };
+		F1F4FF43C568966BB834354165D721F7 /* Pods-iLevel-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = AEB5AF0406CEBA1C55D5AD9493E05DB6 /* Pods-iLevel-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F771D1D5FC5D75CDF00C71DE7153B8BF /* PushNotifications.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BDEFAF4DC0A47F8BE87EF2CA6C72022 /* PushNotifications.swift */; };
+		FB3F0C7536E98083688818D714726226 /* Reason.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4ADDB29CE49CD14E8F8141A187277DCF /* Reason.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		16592CC58A142FF81DFDF1278A8F8503 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B017CC75E2704C686AA0A2203247D9C7;
+			remoteInfo = MqttCocoaAsyncSocket;
+		};
+		2B3032077967D65FCFC1ADC85553DFAE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D03E9E28C0CDF7AC5C210E7AA23852F4;
+			remoteInfo = "Pods-iLevel";
+		};
+		34EDE6121D9C65438FA624927A3A9854 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B017CC75E2704C686AA0A2203247D9C7;
+			remoteInfo = MqttCocoaAsyncSocket;
+		};
+		380520126370931F701AB7EEBAF5F0A7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CC2B1DADA296FECDFA364A1F89C81BDE;
+			remoteInfo = PushNotifications;
+		};
+		3AE4A6ACE9FFA5F468C4252F349E387D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CC2B1DADA296FECDFA364A1F89C81BDE;
+			remoteInfo = PushNotifications;
+		};
+		925B5EF43C37FCD499AB73D17A303C95 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4EB168A830EFA6136FA93357D1F1511A;
+			remoteInfo = CocoaMQTT;
+		};
+		C55E9872D8F17695B6E361C690A1E80B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B017CC75E2704C686AA0A2203247D9C7;
+			remoteInfo = MqttCocoaAsyncSocket;
+		};
+		F95EBC0A92B04ED526D5F998D1CC8DAE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4EB168A830EFA6136FA93357D1F1511A;
+			remoteInfo = CocoaMQTT;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		03C6540BA619C714F2CB62FD353750DB /* Token.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Token.swift; path = Sources/Models/Token.swift; sourceTree = "<group>"; };
+		042418570B2901C4BD8B3DD2507EC62F /* InstanceId.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = InstanceId.swift; path = Sources/Models/InstanceId.swift; sourceTree = "<group>"; };
+		04C6D99B917C14EB35C3F792C872DC54 /* FramePublish.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FramePublish.swift; path = Source/FramePublish.swift; sourceTree = "<group>"; };
+		055010A7BDA4BACC067BBACD0605811D /* CocoaMQTTMessage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CocoaMQTTMessage.swift; path = Source/CocoaMQTTMessage.swift; sourceTree = "<group>"; };
+		05E8FF9222FBCCED2427C31378639930 /* Device.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Device.swift; path = Sources/Models/Device.swift; sourceTree = "<group>"; };
+		061257903706296879655E98728BE4F4 /* MD5.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MD5.swift; path = Sources/Helpers/MD5.swift; sourceTree = "<group>"; };
+		0717E2C2D8A9EFB0CFC622A2921E934F /* Pods-iLevel */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-iLevel"; path = Pods_iLevel.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		07790198056A215CB815B603FD237548 /* RetryStrategy.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RetryStrategy.swift; path = Sources/Protocols/RetryStrategy.swift; sourceTree = "<group>"; };
+		0838DD78DEAAB841EE00DBC0F9DD4DD1 /* PersistenceConstants.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PersistenceConstants.swift; path = Sources/Models/PersistenceConstants.swift; sourceTree = "<group>"; };
+		08DE826BB58AC8456D39338C267DB337 /* MqttCocoaAsyncSocket */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = MqttCocoaAsyncSocket; path = MqttCocoaAsyncSocket.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		09EF76BBDB8908D876AE871D509826B0 /* PushNotifications-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "PushNotifications-prefix.pch"; sourceTree = "<group>"; };
+		0AEA35DAE1BD187EB1DE2A89E5CB57F8 /* MqttCocoaAsyncSocket.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = MqttCocoaAsyncSocket.debug.xcconfig; sourceTree = "<group>"; };
+		0BDEFAF4DC0A47F8BE87EF2CA6C72022 /* PushNotifications.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PushNotifications.swift; path = Sources/PushNotifications.swift; sourceTree = "<group>"; };
+		0EFA5CED1AA046C6A7E176EFA53039A0 /* InterestValidationError.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = InterestValidationError.swift; path = Sources/Models/InterestValidationError.swift; sourceTree = "<group>"; };
+		0F57F088B6BF2D3E383399C5913C6C11 /* Pods-iLevel.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-iLevel.debug.xcconfig"; sourceTree = "<group>"; };
+		1182243A81A2A494E2B8F416583954FD /* ServerSyncProcessHandler.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ServerSyncProcessHandler.swift; path = Sources/Services/ServerSyncProcessHandler.swift; sourceTree = "<group>"; };
+		118BEE285126E2E21B7115741D55B51A /* Pods-iLevel-iLevelUITests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-iLevel-iLevelUITests-acknowledgements.plist"; sourceTree = "<group>"; };
+		11FF6916DD1CE91525866496155C2CE7 /* MqttCocoaAsyncSocket.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = MqttCocoaAsyncSocket.modulemap; sourceTree = "<group>"; };
+		120E0F06DC93EB02C89B3016BA774E79 /* MGCDAsyncSocket.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MGCDAsyncSocket.m; path = Source/GCD/MGCDAsyncSocket.m; sourceTree = "<group>"; };
+		12CCF5CC95EA905126D4AFBE0B01E3E6 /* MqttSubscription.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MqttSubscription.swift; path = Source/MqttSubscription.swift; sourceTree = "<group>"; };
+		165327797F75481F73939566AB0AA453 /* PropertyListReadable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PropertyListReadable.swift; path = Sources/Protocols/PropertyListReadable.swift; sourceTree = "<group>"; };
+		1921BFD542AF32BB088B7A1778FD492C /* EventTypeHandler.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = EventTypeHandler.swift; path = Sources/Services/EventTypeHandler.swift; sourceTree = "<group>"; };
+		1BAC5800F683E0CF4F1DBFDA817B42FF /* Pods-iLevel-iLevelUITests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-iLevel-iLevelUITests.modulemap"; sourceTree = "<group>"; };
+		1C329C15B280A459453CCB4033285878 /* Pods-iLevel.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-iLevel.release.xcconfig"; sourceTree = "<group>"; };
+		1CDC4E711DD8ECFB83F711F6F14AC8AE /* Frame.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Frame.swift; path = Source/Frame.swift; sourceTree = "<group>"; };
+		204CD7E099B409A87DE2897B99820D96 /* CocoaMQTT5.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CocoaMQTT5.swift; path = Source/CocoaMQTT5.swift; sourceTree = "<group>"; };
+		223663C88F91084B8856A0AD47AF8A7A /* CocoaMQTTLogger.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CocoaMQTTLogger.swift; path = Source/CocoaMQTTLogger.swift; sourceTree = "<group>"; };
+		2E254731FAA1DB15BAC1BA1DFF9C46E4 /* FramePubRec.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FramePubRec.swift; path = Source/FramePubRec.swift; sourceTree = "<group>"; };
+		2F3744BCF8024E268ACC1F6CE5093DC6 /* Pods-iLevel-iLevelUITests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-iLevel-iLevelUITests-umbrella.h"; sourceTree = "<group>"; };
+		2F628F6E4AD75C65C9980DA4A70113E0 /* FrameConnAck.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FrameConnAck.swift; path = Source/FrameConnAck.swift; sourceTree = "<group>"; };
+		2F7BC879B03B8A3FCC36F2DAEFE3A6A1 /* FeatureFlags.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FeatureFlags.swift; path = Sources/Models/FeatureFlags.swift; sourceTree = "<group>"; };
+		3141F0B234F9E94B07652BB429F43ACE /* Pods-iLevel-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-iLevel-acknowledgements.markdown"; sourceTree = "<group>"; };
+		31EB009EE14058CF4FA8687213280EAD /* CocoaMQTT-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "CocoaMQTT-dummy.m"; sourceTree = "<group>"; };
+		337339D49B7844D31C3C7E893306E230 /* FrameSubscribe.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FrameSubscribe.swift; path = Source/FrameSubscribe.swift; sourceTree = "<group>"; };
+		343857283B87F9B2B9B80754A445EF0E /* DeviceStateStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DeviceStateStore.swift; path = Sources/Services/DeviceStateStore.swift; sourceTree = "<group>"; };
+		3A90BA6A61BC72A342A33C4E4DB16617 /* CocoaMQTTDeliver.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CocoaMQTTDeliver.swift; path = Source/CocoaMQTTDeliver.swift; sourceTree = "<group>"; };
+		3A9AF443F0D7FC746053E589F9B56F5A /* PushNotifications-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "PushNotifications-dummy.m"; sourceTree = "<group>"; };
+		3CD7EB397BB0AE2C949920FBBD4B887E /* MqttCocoaAsyncSocket-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "MqttCocoaAsyncSocket-dummy.m"; sourceTree = "<group>"; };
+		3F0FA12A65798D023FA759F256F1DBB4 /* Pods-iLevel-iLevelUITests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-iLevel-iLevelUITests-acknowledgements.markdown"; sourceTree = "<group>"; };
+		40A4B04A48D37A91121976311D01DCCC /* FrameUnsubscribe.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FrameUnsubscribe.swift; path = Source/FrameUnsubscribe.swift; sourceTree = "<group>"; };
+		4134CB11F64FDBA8E598A50408AA1738 /* PushNotifications-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "PushNotifications-Info.plist"; sourceTree = "<group>"; };
+		4207B698828F6FC2CD021457AACE64C6 /* Pods-iLevel-iLevelUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-iLevel-iLevelUITests.release.xcconfig"; sourceTree = "<group>"; };
+		4261C42AC0A38ECF9BA65D224DF265C5 /* Pods-iLevel-iLevelUITests-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-iLevel-iLevelUITests-frameworks.sh"; sourceTree = "<group>"; };
+		46B0217C7C05CEFA2E960AAE2795A3CA /* PushNotifications */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = PushNotifications; path = PushNotifications.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		4ADDB29CE49CD14E8F8141A187277DCF /* Reason.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Reason.swift; path = Sources/Models/Reason.swift; sourceTree = "<group>"; };
+		4D01E9ED73EFD12C3CD8ED5AE94700C1 /* PublishId.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PublishId.swift; path = Sources/Models/PublishId.swift; sourceTree = "<group>"; };
+		4E5EDC80E8B38C86C1F2843F9DABAF2D /* MqttCocoaAsyncSocket-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "MqttCocoaAsyncSocket-Info.plist"; sourceTree = "<group>"; };
+		4FDE4BDC69CA30CB5BB1CE03FEEF0BDF /* Pods-iLevelTests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-iLevelTests-dummy.m"; sourceTree = "<group>"; };
+		5618B240ECE8A3CEC27B065FE78E6C07 /* Pods-iLevel-iLevelUITests */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-iLevel-iLevelUITests"; path = Pods_iLevel_iLevelUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		56FCAA1A7AE1DDA45CE69132222F8903 /* MqttDecodeSubAck.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MqttDecodeSubAck.swift; path = Source/MqttDecodeSubAck.swift; sourceTree = "<group>"; };
+		58CDF09FFB5391E7AC81AEB1E2E1B0D1 /* TokenProvider.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TokenProvider.swift; path = Sources/Protocols/TokenProvider.swift; sourceTree = "<group>"; };
+		59F700F2D383215CC89931A97A37AD87 /* ServerSyncJob.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ServerSyncJob.swift; path = Sources/Models/ServerSyncJob.swift; sourceTree = "<group>"; };
+		5CDAD59369A9703AD091A232854704C4 /* MGCDAsyncUdpSocket.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MGCDAsyncUdpSocket.h; path = Source/GCD/MGCDAsyncUdpSocket.h; sourceTree = "<group>"; };
+		5D1853D473340347C9918F50D05CDDA7 /* Constants.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Constants.swift; path = Sources/Models/Constants.swift; sourceTree = "<group>"; };
+		5D463A8887D7A7E3B483EBA575913AC2 /* CocoaMQTT5Message.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CocoaMQTT5Message.swift; path = Source/CocoaMQTT5Message.swift; sourceTree = "<group>"; };
+		5E375844B0117743F1CEDD8ADD5138D2 /* PushNotifications.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = PushNotifications.release.xcconfig; sourceTree = "<group>"; };
+		5E9FC5A98D8F8B925290D3A061AD1468 /* CocoaMQTTTimer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CocoaMQTTTimer.swift; path = Source/CocoaMQTTTimer.swift; sourceTree = "<group>"; };
+		5EC2E681A01164280653C6FAA2E1F0A7 /* MqttDecodePubComp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MqttDecodePubComp.swift; path = Source/MqttDecodePubComp.swift; sourceTree = "<group>"; };
+		5F3799CB7999D42DEC279598A7F1F186 /* Encodable+Encode.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Encodable+Encode.swift"; path = "Sources/Extensions/Encodable+Encode.swift"; sourceTree = "<group>"; };
+		6306A1AFD51B6DB63C98C6895E6AD31F /* ReportEventType.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ReportEventType.swift; path = Sources/Protocols/ReportEventType.swift; sourceTree = "<group>"; };
+		63201EADB2DBFAE8403B437114954A29 /* PushNotificationsStatic.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PushNotificationsStatic.swift; path = Sources/PushNotificationsStatic.swift; sourceTree = "<group>"; };
+		68249D8B9149DD1ED4E58F026FCAD14F /* ServerSyncJobStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ServerSyncJobStore.swift; path = Sources/Services/ServerSyncJobStore.swift; sourceTree = "<group>"; };
+		69061F2D8C6ADCEE414BB4CC7FB820DB /* CocoaMQTT-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "CocoaMQTT-umbrella.h"; sourceTree = "<group>"; };
+		6B7A2B014F0636BB091FEE6705CD69A9 /* MqttDecodeUnsubAck.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MqttDecodeUnsubAck.swift; path = Source/MqttDecodeUnsubAck.swift; sourceTree = "<group>"; };
+		72106D703B636FF5E9385D795705F1D1 /* FrameConnect.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FrameConnect.swift; path = Source/FrameConnect.swift; sourceTree = "<group>"; };
+		741C36572EDAE42445E92178B998CD3B /* DeviceTokenHelper.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DeviceTokenHelper.swift; path = Sources/Helpers/DeviceTokenHelper.swift; sourceTree = "<group>"; };
+		75E8BCF184FEEC68A9AD35DF63F0AAE2 /* CocoaMQTT.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CocoaMQTT.release.xcconfig; sourceTree = "<group>"; };
+		767234FFD1A512896C0EC091B06FFF2A /* MqttDecodePublish.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MqttDecodePublish.swift; path = Source/MqttDecodePublish.swift; sourceTree = "<group>"; };
+		7ABAB7562D0623DFC2D01E0A09448472 /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/Security.framework; sourceTree = DEVELOPER_DIR; };
+		7BD027CF2DBA0C767D5EA89CF1C78EF8 /* Pods-iLevel-iLevelUITests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-iLevel-iLevelUITests-Info.plist"; sourceTree = "<group>"; };
+		7BF410391B42DBE75F903EC6705D971E /* CocoaMQTTReader.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CocoaMQTTReader.swift; path = Source/CocoaMQTTReader.swift; sourceTree = "<group>"; };
+		7CB6704A70D55B80A3F7281F31BAE70C /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		7DB67EEA846449D35951EF11CDBDB1B9 /* FrameAuth.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FrameAuth.swift; path = Source/FrameAuth.swift; sourceTree = "<group>"; };
+		7F4B042E4EFAA57948AE728D0671850B /* PushNotifications.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = PushNotifications.modulemap; sourceTree = "<group>"; };
+		81C6F44944CBB8742E3ABB1721397E50 /* Array+CalculateMD5Hash.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "Array+CalculateMD5Hash.swift"; path = "Sources/Extensions/Array+CalculateMD5Hash.swift"; sourceTree = "<group>"; };
+		87932E5B37B3A0F080945145DACE8183 /* FrameUnsubAck.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FrameUnsubAck.swift; path = Source/FrameUnsubAck.swift; sourceTree = "<group>"; };
+		87BCB334B278F950343AD3F726CA73D4 /* ServerSyncEvent.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ServerSyncEvent.swift; path = Sources/Models/ServerSyncEvent.swift; sourceTree = "<group>"; };
+		87DB2840E7BF678336ADE9BA0EC3775F /* FramePingResp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FramePingResp.swift; path = Source/FramePingResp.swift; sourceTree = "<group>"; };
+		8AEF768CEF2D95D6E2613DC182028180 /* CocoaMQTT.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = CocoaMQTT.modulemap; sourceTree = "<group>"; };
+		8D1273F7D795DAE245B4231DA608AE88 /* Interests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Interests.swift; path = Sources/Models/Interests.swift; sourceTree = "<group>"; };
+		901BA6DE7069DAEF08029E690D4717A1 /* MGCDAsyncUdpSocket.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MGCDAsyncUdpSocket.m; path = Source/GCD/MGCDAsyncUdpSocket.m; sourceTree = "<group>"; };
+		92379E98C0ED6431AEE3D4B60F6229C5 /* Pods-iLevel-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-iLevel-Info.plist"; sourceTree = "<group>"; };
+		936BA7F902195C40B600484834CF65A5 /* MqttAuthProperties.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MqttAuthProperties.swift; path = Source/MqttAuthProperties.swift; sourceTree = "<group>"; };
+		95ECFCFB0382571AAC2AAA6A8ABF14B1 /* CocoaMQTTStorage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CocoaMQTTStorage.swift; path = Source/CocoaMQTTStorage.swift; sourceTree = "<group>"; };
+		96F0EC43BAF2C6571E4EFEF2D2EBF341 /* MqttPublishProperties.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MqttPublishProperties.swift; path = Source/MqttPublishProperties.swift; sourceTree = "<group>"; };
+		970816531421AE1CCCF1B991DD762100 /* PushNotifications.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = PushNotifications.debug.xcconfig; sourceTree = "<group>"; };
+		9A79E9A8A2A4B96D74F7625F339B34CF /* Pods-iLevelTests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-iLevelTests-umbrella.h"; sourceTree = "<group>"; };
+		9BCBC879C757CCD72D2C76175E851AEF /* PushNotificationsError.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PushNotificationsError.swift; path = Sources/Models/PushNotificationsError.swift; sourceTree = "<group>"; };
+		9BF4A55CE339C47AD9D77DE33251B16F /* Pods-iLevelTests */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-iLevelTests"; path = Pods_iLevelTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		9D75FDF828122E6B49B87CCA1A3B28D6 /* URL+NetworkService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "URL+NetworkService.swift"; path = "Sources/Extensions/URL+NetworkService.swift"; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		9FD982ED654FB83D93F2D540C3E8D53F /* CocoaMQTTSocket.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CocoaMQTTSocket.swift; path = Source/CocoaMQTTSocket.swift; sourceTree = "<group>"; };
+		A219079B6188F937E15395E99D89E786 /* MqttConnectProperties.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MqttConnectProperties.swift; path = Source/MqttConnectProperties.swift; sourceTree = "<group>"; };
+		A250EEE9BBA08AC799D49327E79C82F4 /* SDK.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SDK.swift; path = Sources/Models/SDK.swift; sourceTree = "<group>"; };
+		A2B8D8969342C2AD3B1CD4E2FA4778D7 /* MqttCocoaAsyncSocket-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MqttCocoaAsyncSocket-umbrella.h"; sourceTree = "<group>"; };
+		A4982A6E3D9BE5B25CDDA1B1C809EA5D /* MultipleInvalidInterestsError.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MultipleInvalidInterestsError.swift; path = Sources/Models/MultipleInvalidInterestsError.swift; sourceTree = "<group>"; };
+		A6BE90665B4A1053C5FF26D5289CBC83 /* CFNetwork.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CFNetwork.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/CFNetwork.framework; sourceTree = DEVELOPER_DIR; };
+		AB5B0F03CBC62723133435FA13CDF98E /* PushNotificationsNetworkable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PushNotificationsNetworkable.swift; path = Sources/Protocols/PushNotificationsNetworkable.swift; sourceTree = "<group>"; };
+		AEB5AF0406CEBA1C55D5AD9493E05DB6 /* Pods-iLevel-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-iLevel-umbrella.h"; sourceTree = "<group>"; };
+		B3AD0AFEF625B57A0CA2259AB96715A3 /* MqttDecodePubAck.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MqttDecodePubAck.swift; path = Source/MqttDecodePubAck.swift; sourceTree = "<group>"; };
+		B7B07947356571C3D3716E06074959C1 /* CocoaMQTTReasonCode.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CocoaMQTTReasonCode.swift; path = Source/CocoaMQTTReasonCode.swift; sourceTree = "<group>"; };
+		BE955FAD3DAB95066F5FA2D34A046744 /* Pods-iLevel-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-iLevel-frameworks.sh"; sourceTree = "<group>"; };
+		C0722CF21E0E2E0D3021B0503329C56F /* Metadata.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Metadata.swift; path = Sources/Models/Metadata.swift; sourceTree = "<group>"; };
+		C360155E0ABEF1ABF2CA7B3D4A4EEDA3 /* Pods-iLevel-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-iLevel-acknowledgements.plist"; sourceTree = "<group>"; };
+		C3FECF25CFB50615E3B54107FC1B0244 /* HTTPMethod.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = HTTPMethod.swift; path = Sources/Models/HTTPMethod.swift; sourceTree = "<group>"; };
+		C51FFC101A8CF32B3CCABFE41460E9C8 /* Pods-iLevel-iLevelUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-iLevel-iLevelUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		C53C0E6E4E502BC1577C3FC9D27C9EE0 /* BeamsTokenProvider.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BeamsTokenProvider.swift; path = Sources/Services/BeamsTokenProvider.swift; sourceTree = "<group>"; };
+		C62431A5C25CAD46C9180CA29447AF5D /* FramePubComp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FramePubComp.swift; path = Source/FramePubComp.swift; sourceTree = "<group>"; };
+		C708890F78B2DFD14BF7C82C0E08D19B /* FramePingReq.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FramePingReq.swift; path = Source/FramePingReq.swift; sourceTree = "<group>"; };
+		C728191E13ADBAE0599D3B58440A2F64 /* MqttCocoaAsyncSocket-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MqttCocoaAsyncSocket-prefix.pch"; sourceTree = "<group>"; };
+		C8ED31DC9D1AF7AA79AC1AB31105417E /* String+HexStringToData.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = "String+HexStringToData.swift"; path = "Sources/Extensions/String+HexStringToData.swift"; sourceTree = "<group>"; };
+		C9D10683051B633D2E40EF096508E9A2 /* Pods-iLevel-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-iLevel-dummy.m"; sourceTree = "<group>"; };
+		CB9E6D0BAB4CFF0F2E24DD1AEFF338F7 /* CocoaMQTT.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CocoaMQTT.debug.xcconfig; sourceTree = "<group>"; };
+		CE547F35BBF5DDAE5AF731168C12D4AB /* Pods-iLevelTests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-iLevelTests-Info.plist"; sourceTree = "<group>"; };
+		D0106CF16741049563166F991E71B160 /* CocoaMQTTTypes.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CocoaMQTTTypes.swift; path = Source/CocoaMQTTTypes.swift; sourceTree = "<group>"; };
+		D0BA547EBC45D24D331F6B5D0826E4E1 /* CocoaMQTT.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CocoaMQTT.swift; path = Source/CocoaMQTT.swift; sourceTree = "<group>"; };
+		D141C2B3B2373B21B9BA96A73A1110F7 /* Pods-iLevelTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-iLevelTests.debug.xcconfig"; sourceTree = "<group>"; };
+		D613AFA36F3C88775920FF385E3C3A7A /* MqttDecodeConnAck.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MqttDecodeConnAck.swift; path = Source/MqttDecodeConnAck.swift; sourceTree = "<group>"; };
+		D61E15E405E027E707321F543AEC5CA4 /* MqttDecodePubRec.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MqttDecodePubRec.swift; path = Source/MqttDecodePubRec.swift; sourceTree = "<group>"; };
+		DAB1F9BA05981CE0CC986C55DB0579F0 /* SystemVersion.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SystemVersion.swift; path = Sources/Models/SystemVersion.swift; sourceTree = "<group>"; };
+		DD3632BCB34C0738B89C71919E6BBE60 /* Register.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Register.swift; path = Sources/Models/Register.swift; sourceTree = "<group>"; };
+		DDE345AC09E0B555D0EA4DB5E25DE748 /* NetworkService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NetworkService.swift; path = Sources/Services/NetworkService.swift; sourceTree = "<group>"; };
+		DE313ADA43A116215B6661CC3369F724 /* Pods-iLevelTests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-iLevelTests-acknowledgements.plist"; sourceTree = "<group>"; };
+		DF4225BB696F31B031DC317ECAADDFB6 /* MGCDAsyncSocket.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MGCDAsyncSocket.h; path = Source/GCD/MGCDAsyncSocket.h; sourceTree = "<group>"; };
+		E3D1C5B50EAE0B3E05E35C42E7F38738 /* PushNotificationsAPIError.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PushNotificationsAPIError.swift; path = Sources/Models/PushNotificationsAPIError.swift; sourceTree = "<group>"; };
+		E5400721E696AB9A4120930DAEF0324C /* AuthData.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AuthData.swift; path = Sources/Models/AuthData.swift; sourceTree = "<group>"; };
+		E5586D2D7D79C32FA0D3623FD96D5F99 /* ServerSyncEventHandler.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ServerSyncEventHandler.swift; path = Sources/Services/ServerSyncEventHandler.swift; sourceTree = "<group>"; };
+		E5DB44D0AEA0A8E64DD5432FE7C92834 /* CocoaMQTT-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "CocoaMQTT-Info.plist"; sourceTree = "<group>"; };
+		E67F26F2007EA36F8559D8A20671EFFE /* FrameSubAck.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FrameSubAck.swift; path = Source/FrameSubAck.swift; sourceTree = "<group>"; };
+		E68E334EECE80FE78C1A3562DD0DEAC7 /* Pods-iLevel.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-iLevel.modulemap"; sourceTree = "<group>"; };
+		E6A4E1627379D6540B81A470C575D716 /* CocoaMQTT */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = CocoaMQTT; path = CocoaMQTT.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		EB86CF7E402C25433DDF0233557463F5 /* Pods-iLevelTests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-iLevelTests.modulemap"; sourceTree = "<group>"; };
+		ECEA33131B88E8251E74E312242609E4 /* PusherAlreadyRegisteredError.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PusherAlreadyRegisteredError.swift; path = Sources/Models/PusherAlreadyRegisteredError.swift; sourceTree = "<group>"; };
+		EEA3565FFF3C49B4B65CF649C33899D7 /* Pods-iLevelTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-iLevelTests.release.xcconfig"; sourceTree = "<group>"; };
+		F0BF0049EAA5D31B09CEA0B45A45E35D /* Pods-iLevel-iLevelUITests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-iLevel-iLevelUITests-dummy.m"; sourceTree = "<group>"; };
+		F33FE6BA3F3C47DC435E631658BA93FB /* RemoteNotificationType.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RemoteNotificationType.swift; path = Sources/Models/RemoteNotificationType.swift; sourceTree = "<group>"; };
+		F4F43A543E0A7C3A08D44BA9810631B0 /* FramePubAck.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FramePubAck.swift; path = Source/FramePubAck.swift; sourceTree = "<group>"; };
+		F7AEB7A54A43EE8C2EC99FF4AA5FD563 /* MqttCocoaAsyncSocket.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = MqttCocoaAsyncSocket.release.xcconfig; sourceTree = "<group>"; };
+		F8F2A1C9B41B0DFED6F98CFD7336E414 /* FrameDisconnect.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FrameDisconnect.swift; path = Source/FrameDisconnect.swift; sourceTree = "<group>"; };
+		FAFB1B4C6793787A49F50AC6F361C9FD /* FramePubRel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FramePubRel.swift; path = Source/FramePubRel.swift; sourceTree = "<group>"; };
+		FBD2B77A36332481A25FCADF8F495544 /* CocoaMQTT-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "CocoaMQTT-prefix.pch"; sourceTree = "<group>"; };
+		FCB649201704CE60083535407810B976 /* PushNotifications-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "PushNotifications-umbrella.h"; sourceTree = "<group>"; };
+		FF2D5420C3F13ECFD9A8EB71788178CB /* MqttDecodePubRel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MqttDecodePubRel.swift; path = Source/MqttDecodePubRel.swift; sourceTree = "<group>"; };
+		FF58826C3924AE30FC830023EC778D3E /* CocoaMQTTProperty.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CocoaMQTTProperty.swift; path = Source/CocoaMQTTProperty.swift; sourceTree = "<group>"; };
+		FF8F878D6600747C99F087E7A83CC4A9 /* Pods-iLevelTests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-iLevelTests-acknowledgements.markdown"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0437805370F6C70C05DA9B510AF23326 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				24651BD9CA6DC5EE657B145CD4E1398C /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5ACC39615B4F80768B4F6894C1BA0966 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				078FD2EC4B7D975F8D638475E2803464 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		91D429F2551583435F671A4946A5AC09 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AB1310F4EAE79A1DE27CCE3D240A9FDC /* CFNetwork.framework in Frameworks */,
+				6F6FA153405086AB0943F48161AF9E68 /* Foundation.framework in Frameworks */,
+				CB6A806EA33C2BFE337662D0A00A07D8 /* Security.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B531561E0DF578B10DB9376A44EE7653 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8E1E938B2D22ACFA4F963E11F01872C5 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C69D183F39151FB44570406575303112 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1DE74A290C445C81614D1593D9B13447 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E0CDD3FB80E2A6C64899EF77C31C9E20 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D2C3F1FDF5A40A4CEE91AC798E55DD02 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		03C5C200A0787E300053CFA8F53CA094 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				D5B250C191F0E4C7AD947CD0C88A0F4B /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		0C7CC84A8912F0043BF9070CB091A396 /* CocoaMQTT */ = {
+			isa = PBXGroup;
+			children = (
+				0E11D487EAC60B9E21E7CF0694AA3796 /* Core */,
+				367736435DDF8424646FF58EFDCDD0D6 /* Support Files */,
+			);
+			name = CocoaMQTT;
+			path = CocoaMQTT;
+			sourceTree = "<group>";
+		};
+		0E11D487EAC60B9E21E7CF0694AA3796 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				D0BA547EBC45D24D331F6B5D0826E4E1 /* CocoaMQTT.swift */,
+				204CD7E099B409A87DE2897B99820D96 /* CocoaMQTT5.swift */,
+				5D463A8887D7A7E3B483EBA575913AC2 /* CocoaMQTT5Message.swift */,
+				3A90BA6A61BC72A342A33C4E4DB16617 /* CocoaMQTTDeliver.swift */,
+				223663C88F91084B8856A0AD47AF8A7A /* CocoaMQTTLogger.swift */,
+				055010A7BDA4BACC067BBACD0605811D /* CocoaMQTTMessage.swift */,
+				FF58826C3924AE30FC830023EC778D3E /* CocoaMQTTProperty.swift */,
+				7BF410391B42DBE75F903EC6705D971E /* CocoaMQTTReader.swift */,
+				B7B07947356571C3D3716E06074959C1 /* CocoaMQTTReasonCode.swift */,
+				9FD982ED654FB83D93F2D540C3E8D53F /* CocoaMQTTSocket.swift */,
+				95ECFCFB0382571AAC2AAA6A8ABF14B1 /* CocoaMQTTStorage.swift */,
+				5E9FC5A98D8F8B925290D3A061AD1468 /* CocoaMQTTTimer.swift */,
+				D0106CF16741049563166F991E71B160 /* CocoaMQTTTypes.swift */,
+				1CDC4E711DD8ECFB83F711F6F14AC8AE /* Frame.swift */,
+				7DB67EEA846449D35951EF11CDBDB1B9 /* FrameAuth.swift */,
+				2F628F6E4AD75C65C9980DA4A70113E0 /* FrameConnAck.swift */,
+				72106D703B636FF5E9385D795705F1D1 /* FrameConnect.swift */,
+				F8F2A1C9B41B0DFED6F98CFD7336E414 /* FrameDisconnect.swift */,
+				C708890F78B2DFD14BF7C82C0E08D19B /* FramePingReq.swift */,
+				87DB2840E7BF678336ADE9BA0EC3775F /* FramePingResp.swift */,
+				F4F43A543E0A7C3A08D44BA9810631B0 /* FramePubAck.swift */,
+				C62431A5C25CAD46C9180CA29447AF5D /* FramePubComp.swift */,
+				04C6D99B917C14EB35C3F792C872DC54 /* FramePublish.swift */,
+				2E254731FAA1DB15BAC1BA1DFF9C46E4 /* FramePubRec.swift */,
+				FAFB1B4C6793787A49F50AC6F361C9FD /* FramePubRel.swift */,
+				E67F26F2007EA36F8559D8A20671EFFE /* FrameSubAck.swift */,
+				337339D49B7844D31C3C7E893306E230 /* FrameSubscribe.swift */,
+				87932E5B37B3A0F080945145DACE8183 /* FrameUnsubAck.swift */,
+				40A4B04A48D37A91121976311D01DCCC /* FrameUnsubscribe.swift */,
+				936BA7F902195C40B600484834CF65A5 /* MqttAuthProperties.swift */,
+				A219079B6188F937E15395E99D89E786 /* MqttConnectProperties.swift */,
+				D613AFA36F3C88775920FF385E3C3A7A /* MqttDecodeConnAck.swift */,
+				B3AD0AFEF625B57A0CA2259AB96715A3 /* MqttDecodePubAck.swift */,
+				5EC2E681A01164280653C6FAA2E1F0A7 /* MqttDecodePubComp.swift */,
+				767234FFD1A512896C0EC091B06FFF2A /* MqttDecodePublish.swift */,
+				D61E15E405E027E707321F543AEC5CA4 /* MqttDecodePubRec.swift */,
+				FF2D5420C3F13ECFD9A8EB71788178CB /* MqttDecodePubRel.swift */,
+				56FCAA1A7AE1DDA45CE69132222F8903 /* MqttDecodeSubAck.swift */,
+				6B7A2B014F0636BB091FEE6705CD69A9 /* MqttDecodeUnsubAck.swift */,
+				96F0EC43BAF2C6571E4EFEF2D2EBF341 /* MqttPublishProperties.swift */,
+				12CCF5CC95EA905126D4AFBE0B01E3E6 /* MqttSubscription.swift */,
+			);
+			name = Core;
+			sourceTree = "<group>";
+		};
+		1572062486D978A9811E64C57F2D3116 /* Pods-iLevel */ = {
+			isa = PBXGroup;
+			children = (
+				E68E334EECE80FE78C1A3562DD0DEAC7 /* Pods-iLevel.modulemap */,
+				3141F0B234F9E94B07652BB429F43ACE /* Pods-iLevel-acknowledgements.markdown */,
+				C360155E0ABEF1ABF2CA7B3D4A4EEDA3 /* Pods-iLevel-acknowledgements.plist */,
+				C9D10683051B633D2E40EF096508E9A2 /* Pods-iLevel-dummy.m */,
+				BE955FAD3DAB95066F5FA2D34A046744 /* Pods-iLevel-frameworks.sh */,
+				92379E98C0ED6431AEE3D4B60F6229C5 /* Pods-iLevel-Info.plist */,
+				AEB5AF0406CEBA1C55D5AD9493E05DB6 /* Pods-iLevel-umbrella.h */,
+				0F57F088B6BF2D3E383399C5913C6C11 /* Pods-iLevel.debug.xcconfig */,
+				1C329C15B280A459453CCB4033285878 /* Pods-iLevel.release.xcconfig */,
+			);
+			name = "Pods-iLevel";
+			path = "Target Support Files/Pods-iLevel";
+			sourceTree = "<group>";
+		};
+		2FDAE741AE3B84B242ED61EA6016A862 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				7F4B042E4EFAA57948AE728D0671850B /* PushNotifications.modulemap */,
+				3A9AF443F0D7FC746053E589F9B56F5A /* PushNotifications-dummy.m */,
+				4134CB11F64FDBA8E598A50408AA1738 /* PushNotifications-Info.plist */,
+				09EF76BBDB8908D876AE871D509826B0 /* PushNotifications-prefix.pch */,
+				FCB649201704CE60083535407810B976 /* PushNotifications-umbrella.h */,
+				970816531421AE1CCCF1B991DD762100 /* PushNotifications.debug.xcconfig */,
+				5E375844B0117743F1CEDD8ADD5138D2 /* PushNotifications.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/PushNotifications";
+			sourceTree = "<group>";
+		};
+		30D5E94834447B84B35F3D04F5DD27B8 /* MqttCocoaAsyncSocket */ = {
+			isa = PBXGroup;
+			children = (
+				DF4225BB696F31B031DC317ECAADDFB6 /* MGCDAsyncSocket.h */,
+				120E0F06DC93EB02C89B3016BA774E79 /* MGCDAsyncSocket.m */,
+				5CDAD59369A9703AD091A232854704C4 /* MGCDAsyncUdpSocket.h */,
+				901BA6DE7069DAEF08029E690D4717A1 /* MGCDAsyncUdpSocket.m */,
+				685B9A75710F8F4E54685B6111DC524D /* Support Files */,
+			);
+			name = MqttCocoaAsyncSocket;
+			path = MqttCocoaAsyncSocket;
+			sourceTree = "<group>";
+		};
+		367736435DDF8424646FF58EFDCDD0D6 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				8AEF768CEF2D95D6E2613DC182028180 /* CocoaMQTT.modulemap */,
+				31EB009EE14058CF4FA8687213280EAD /* CocoaMQTT-dummy.m */,
+				E5DB44D0AEA0A8E64DD5432FE7C92834 /* CocoaMQTT-Info.plist */,
+				FBD2B77A36332481A25FCADF8F495544 /* CocoaMQTT-prefix.pch */,
+				69061F2D8C6ADCEE414BB4CC7FB820DB /* CocoaMQTT-umbrella.h */,
+				CB9E6D0BAB4CFF0F2E24DD1AEFF338F7 /* CocoaMQTT.debug.xcconfig */,
+				75E8BCF184FEEC68A9AD35DF63F0AAE2 /* CocoaMQTT.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/CocoaMQTT";
+			sourceTree = "<group>";
+		};
+		42D4F4B2BF57D653A1CC491C0C5B7938 /* PushNotifications */ = {
+			isa = PBXGroup;
+			children = (
+				81C6F44944CBB8742E3ABB1721397E50 /* Array+CalculateMD5Hash.swift */,
+				E5400721E696AB9A4120930DAEF0324C /* AuthData.swift */,
+				C53C0E6E4E502BC1577C3FC9D27C9EE0 /* BeamsTokenProvider.swift */,
+				5D1853D473340347C9918F50D05CDDA7 /* Constants.swift */,
+				05E8FF9222FBCCED2427C31378639930 /* Device.swift */,
+				343857283B87F9B2B9B80754A445EF0E /* DeviceStateStore.swift */,
+				741C36572EDAE42445E92178B998CD3B /* DeviceTokenHelper.swift */,
+				5F3799CB7999D42DEC279598A7F1F186 /* Encodable+Encode.swift */,
+				1921BFD542AF32BB088B7A1778FD492C /* EventTypeHandler.swift */,
+				2F7BC879B03B8A3FCC36F2DAEFE3A6A1 /* FeatureFlags.swift */,
+				C3FECF25CFB50615E3B54107FC1B0244 /* HTTPMethod.swift */,
+				042418570B2901C4BD8B3DD2507EC62F /* InstanceId.swift */,
+				8D1273F7D795DAE245B4231DA608AE88 /* Interests.swift */,
+				0EFA5CED1AA046C6A7E176EFA53039A0 /* InterestValidationError.swift */,
+				061257903706296879655E98728BE4F4 /* MD5.swift */,
+				C0722CF21E0E2E0D3021B0503329C56F /* Metadata.swift */,
+				A4982A6E3D9BE5B25CDDA1B1C809EA5D /* MultipleInvalidInterestsError.swift */,
+				DDE345AC09E0B555D0EA4DB5E25DE748 /* NetworkService.swift */,
+				0838DD78DEAAB841EE00DBC0F9DD4DD1 /* PersistenceConstants.swift */,
+				165327797F75481F73939566AB0AA453 /* PropertyListReadable.swift */,
+				4D01E9ED73EFD12C3CD8ED5AE94700C1 /* PublishId.swift */,
+				ECEA33131B88E8251E74E312242609E4 /* PusherAlreadyRegisteredError.swift */,
+				0BDEFAF4DC0A47F8BE87EF2CA6C72022 /* PushNotifications.swift */,
+				E3D1C5B50EAE0B3E05E35C42E7F38738 /* PushNotificationsAPIError.swift */,
+				9BCBC879C757CCD72D2C76175E851AEF /* PushNotificationsError.swift */,
+				AB5B0F03CBC62723133435FA13CDF98E /* PushNotificationsNetworkable.swift */,
+				63201EADB2DBFAE8403B437114954A29 /* PushNotificationsStatic.swift */,
+				4ADDB29CE49CD14E8F8141A187277DCF /* Reason.swift */,
+				DD3632BCB34C0738B89C71919E6BBE60 /* Register.swift */,
+				F33FE6BA3F3C47DC435E631658BA93FB /* RemoteNotificationType.swift */,
+				6306A1AFD51B6DB63C98C6895E6AD31F /* ReportEventType.swift */,
+				07790198056A215CB815B603FD237548 /* RetryStrategy.swift */,
+				A250EEE9BBA08AC799D49327E79C82F4 /* SDK.swift */,
+				87BCB334B278F950343AD3F726CA73D4 /* ServerSyncEvent.swift */,
+				E5586D2D7D79C32FA0D3623FD96D5F99 /* ServerSyncEventHandler.swift */,
+				59F700F2D383215CC89931A97A37AD87 /* ServerSyncJob.swift */,
+				68249D8B9149DD1ED4E58F026FCAD14F /* ServerSyncJobStore.swift */,
+				1182243A81A2A494E2B8F416583954FD /* ServerSyncProcessHandler.swift */,
+				C8ED31DC9D1AF7AA79AC1AB31105417E /* String+HexStringToData.swift */,
+				DAB1F9BA05981CE0CC986C55DB0579F0 /* SystemVersion.swift */,
+				03C6540BA619C714F2CB62FD353750DB /* Token.swift */,
+				58CDF09FFB5391E7AC81AEB1E2E1B0D1 /* TokenProvider.swift */,
+				9D75FDF828122E6B49B87CCA1A3B28D6 /* URL+NetworkService.swift */,
+				2FDAE741AE3B84B242ED61EA6016A862 /* Support Files */,
+			);
+			name = PushNotifications;
+			path = PushNotifications;
+			sourceTree = "<group>";
+		};
+		685B9A75710F8F4E54685B6111DC524D /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				11FF6916DD1CE91525866496155C2CE7 /* MqttCocoaAsyncSocket.modulemap */,
+				3CD7EB397BB0AE2C949920FBBD4B887E /* MqttCocoaAsyncSocket-dummy.m */,
+				4E5EDC80E8B38C86C1F2843F9DABAF2D /* MqttCocoaAsyncSocket-Info.plist */,
+				C728191E13ADBAE0599D3B58440A2F64 /* MqttCocoaAsyncSocket-prefix.pch */,
+				A2B8D8969342C2AD3B1CD4E2FA4778D7 /* MqttCocoaAsyncSocket-umbrella.h */,
+				0AEA35DAE1BD187EB1DE2A89E5CB57F8 /* MqttCocoaAsyncSocket.debug.xcconfig */,
+				F7AEB7A54A43EE8C2EC99FF4AA5FD563 /* MqttCocoaAsyncSocket.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/MqttCocoaAsyncSocket";
+			sourceTree = "<group>";
+		};
+		6B97C7C75D46F58E600A012C9463ECE9 /* Pods-iLevel-iLevelUITests */ = {
+			isa = PBXGroup;
+			children = (
+				1BAC5800F683E0CF4F1DBFDA817B42FF /* Pods-iLevel-iLevelUITests.modulemap */,
+				3F0FA12A65798D023FA759F256F1DBB4 /* Pods-iLevel-iLevelUITests-acknowledgements.markdown */,
+				118BEE285126E2E21B7115741D55B51A /* Pods-iLevel-iLevelUITests-acknowledgements.plist */,
+				F0BF0049EAA5D31B09CEA0B45A45E35D /* Pods-iLevel-iLevelUITests-dummy.m */,
+				4261C42AC0A38ECF9BA65D224DF265C5 /* Pods-iLevel-iLevelUITests-frameworks.sh */,
+				7BD027CF2DBA0C767D5EA89CF1C78EF8 /* Pods-iLevel-iLevelUITests-Info.plist */,
+				2F3744BCF8024E268ACC1F6CE5093DC6 /* Pods-iLevel-iLevelUITests-umbrella.h */,
+				C51FFC101A8CF32B3CCABFE41460E9C8 /* Pods-iLevel-iLevelUITests.debug.xcconfig */,
+				4207B698828F6FC2CD021457AACE64C6 /* Pods-iLevel-iLevelUITests.release.xcconfig */,
+			);
+			name = "Pods-iLevel-iLevelUITests";
+			path = "Target Support Files/Pods-iLevel-iLevelUITests";
+			sourceTree = "<group>";
+		};
+		8A585E32466FF571CDCBAC06943DED08 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				0C7CC84A8912F0043BF9070CB091A396 /* CocoaMQTT */,
+				30D5E94834447B84B35F3D04F5DD27B8 /* MqttCocoaAsyncSocket */,
+				42D4F4B2BF57D653A1CC491C0C5B7938 /* PushNotifications */,
+			);
+			name = Pods;
+			sourceTree = "<group>";
+		};
+		A5E8D38473683CCD963653935E5BB8F2 /* Pods-iLevelTests */ = {
+			isa = PBXGroup;
+			children = (
+				EB86CF7E402C25433DDF0233557463F5 /* Pods-iLevelTests.modulemap */,
+				FF8F878D6600747C99F087E7A83CC4A9 /* Pods-iLevelTests-acknowledgements.markdown */,
+				DE313ADA43A116215B6661CC3369F724 /* Pods-iLevelTests-acknowledgements.plist */,
+				4FDE4BDC69CA30CB5BB1CE03FEEF0BDF /* Pods-iLevelTests-dummy.m */,
+				CE547F35BBF5DDAE5AF731168C12D4AB /* Pods-iLevelTests-Info.plist */,
+				9A79E9A8A2A4B96D74F7625F339B34CF /* Pods-iLevelTests-umbrella.h */,
+				D141C2B3B2373B21B9BA96A73A1110F7 /* Pods-iLevelTests.debug.xcconfig */,
+				EEA3565FFF3C49B4B65CF649C33899D7 /* Pods-iLevelTests.release.xcconfig */,
+			);
+			name = "Pods-iLevelTests";
+			path = "Target Support Files/Pods-iLevelTests";
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				03C5C200A0787E300053CFA8F53CA094 /* Frameworks */,
+				8A585E32466FF571CDCBAC06943DED08 /* Pods */,
+				E9943F50C7B4218009426F51916B5F29 /* Products */,
+				D52BC517E71BC1F5A26F430E1D613215 /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D52BC517E71BC1F5A26F430E1D613215 /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				1572062486D978A9811E64C57F2D3116 /* Pods-iLevel */,
+				6B97C7C75D46F58E600A012C9463ECE9 /* Pods-iLevel-iLevelUITests */,
+				A5E8D38473683CCD963653935E5BB8F2 /* Pods-iLevelTests */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		D5B250C191F0E4C7AD947CD0C88A0F4B /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				A6BE90665B4A1053C5FF26D5289CBC83 /* CFNetwork.framework */,
+				7CB6704A70D55B80A3F7281F31BAE70C /* Foundation.framework */,
+				7ABAB7562D0623DFC2D01E0A09448472 /* Security.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		E9943F50C7B4218009426F51916B5F29 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E6A4E1627379D6540B81A470C575D716 /* CocoaMQTT */,
+				08DE826BB58AC8456D39338C267DB337 /* MqttCocoaAsyncSocket */,
+				0717E2C2D8A9EFB0CFC622A2921E934F /* Pods-iLevel */,
+				5618B240ECE8A3CEC27B065FE78E6C07 /* Pods-iLevel-iLevelUITests */,
+				9BF4A55CE339C47AD9D77DE33251B16F /* Pods-iLevelTests */,
+				46B0217C7C05CEFA2E960AAE2795A3CA /* PushNotifications */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		0DCD806F3CEEAE721FA71A39D6983084 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F1F4FF43C568966BB834354165D721F7 /* Pods-iLevel-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		12C283ABFF2A724600DC3B5FF6DDF005 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				00654254E55F9442494F2093B6375B64 /* CocoaMQTT-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		373299BDF9241917DDC774B0825155F5 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4D23B45F887A7894D69BF6508FA4497B /* Pods-iLevelTests-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5B1621AB14CC765131A962323555CF3D /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				63699F1ED1FC756F8B0346AFB25E9D04 /* MGCDAsyncSocket.h in Headers */,
+				A84B0DB1E117E355C0E741369C7702FF /* MGCDAsyncUdpSocket.h in Headers */,
+				D01B3A5ED72C6890D48332A590EB377A /* MqttCocoaAsyncSocket-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9957F6E44192461F2C6D32C53639DC99 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B8898EF611BB7FEBA1130EE1163D5176 /* PushNotifications-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CD1E8AC0BA55F32A0738E36ADD7B270B /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0624D60A9575E92D8B6DF359A8C7E6B4 /* Pods-iLevel-iLevelUITests-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		0334DFA5A8C6033348D1E1C90C3850B2 /* Pods-iLevel-iLevelUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 212A91229EF7359BBD8D7D04C466AF33 /* Build configuration list for PBXNativeTarget "Pods-iLevel-iLevelUITests" */;
+			buildPhases = (
+				CD1E8AC0BA55F32A0738E36ADD7B270B /* Headers */,
+				6FBE4DA41E9F6D4394125C3D91B57C93 /* Sources */,
+				C69D183F39151FB44570406575303112 /* Frameworks */,
+				AFB6AAEFF7432855C66857CEC2B236CC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A6E0C5C9E5E707BAE7459BF5C3136C81 /* PBXTargetDependency */,
+				43BDD3E3F16B6C38BEA8154655927C09 /* PBXTargetDependency */,
+				68D6FEF26DE7A58E35F081A88DB6A659 /* PBXTargetDependency */,
+			);
+			name = "Pods-iLevel-iLevelUITests";
+			productName = Pods_iLevel_iLevelUITests;
+			productReference = 5618B240ECE8A3CEC27B065FE78E6C07 /* Pods-iLevel-iLevelUITests */;
+			productType = "com.apple.product-type.framework";
+		};
+		4EB168A830EFA6136FA93357D1F1511A /* CocoaMQTT */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3ABDDB4167E34C01CB195655EEA9379C /* Build configuration list for PBXNativeTarget "CocoaMQTT" */;
+			buildPhases = (
+				12C283ABFF2A724600DC3B5FF6DDF005 /* Headers */,
+				A73B9A1D7A255349A15944D378F616F1 /* Sources */,
+				E0CDD3FB80E2A6C64899EF77C31C9E20 /* Frameworks */,
+				81A35C84E95F0BFAA75173DF0E149C40 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5608C983BF55A18C34CA1F52378FCC00 /* PBXTargetDependency */,
+			);
+			name = CocoaMQTT;
+			productName = CocoaMQTT;
+			productReference = E6A4E1627379D6540B81A470C575D716 /* CocoaMQTT */;
+			productType = "com.apple.product-type.framework";
+		};
+		6EDDF93FADBA4663FE930A636D2B9863 /* Pods-iLevelTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4C5E00DF8366F5C1E2C483FB92A92EF9 /* Build configuration list for PBXNativeTarget "Pods-iLevelTests" */;
+			buildPhases = (
+				373299BDF9241917DDC774B0825155F5 /* Headers */,
+				6B30523F241C7F61615F14E8DE5DFF66 /* Sources */,
+				0437805370F6C70C05DA9B510AF23326 /* Frameworks */,
+				5B2A12EE2AF8D642D1C85F535487C0A6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				64A491D2EABA1F8315B04D245A103357 /* PBXTargetDependency */,
+			);
+			name = "Pods-iLevelTests";
+			productName = Pods_iLevelTests;
+			productReference = 9BF4A55CE339C47AD9D77DE33251B16F /* Pods-iLevelTests */;
+			productType = "com.apple.product-type.framework";
+		};
+		B017CC75E2704C686AA0A2203247D9C7 /* MqttCocoaAsyncSocket */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1AB148DB220CB95B75A8453EE04EE4CF /* Build configuration list for PBXNativeTarget "MqttCocoaAsyncSocket" */;
+			buildPhases = (
+				5B1621AB14CC765131A962323555CF3D /* Headers */,
+				87F127E49B70D277D2A2432CA8BEFB50 /* Sources */,
+				91D429F2551583435F671A4946A5AC09 /* Frameworks */,
+				E6A1DE4094DF65BFE713D1EA0CA14CC6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MqttCocoaAsyncSocket;
+			productName = MqttCocoaAsyncSocket;
+			productReference = 08DE826BB58AC8456D39338C267DB337 /* MqttCocoaAsyncSocket */;
+			productType = "com.apple.product-type.framework";
+		};
+		CC2B1DADA296FECDFA364A1F89C81BDE /* PushNotifications */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BBF1A8F0E46DE8E9FDE367BDF1606615 /* Build configuration list for PBXNativeTarget "PushNotifications" */;
+			buildPhases = (
+				9957F6E44192461F2C6D32C53639DC99 /* Headers */,
+				98100A583E05F5618F95BFFECAAE1298 /* Sources */,
+				5ACC39615B4F80768B4F6894C1BA0966 /* Frameworks */,
+				ABA1280306A476B8C2D3B73C1BD72A5D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PushNotifications;
+			productName = PushNotifications;
+			productReference = 46B0217C7C05CEFA2E960AAE2795A3CA /* PushNotifications */;
+			productType = "com.apple.product-type.framework";
+		};
+		D03E9E28C0CDF7AC5C210E7AA23852F4 /* Pods-iLevel */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 347DE34ADE96AEDFAEE095DC0B5A1482 /* Build configuration list for PBXNativeTarget "Pods-iLevel" */;
+			buildPhases = (
+				0DCD806F3CEEAE721FA71A39D6983084 /* Headers */,
+				A9FBC5B370F29CC0C11AFB2C6DB820A9 /* Sources */,
+				B531561E0DF578B10DB9376A44EE7653 /* Frameworks */,
+				64DFACAEA2330A63C088E945CCCB133C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EB468D2E79398B5A36EE20386BDF46B6 /* PBXTargetDependency */,
+				94F0C87FE3F90843FBB1B792A4FAE169 /* PBXTargetDependency */,
+				BD1005A903D582652214F534A02E4965 /* PBXTargetDependency */,
+			);
+			name = "Pods-iLevel";
+			productName = Pods_iLevel;
+			productReference = 0717E2C2D8A9EFB0CFC622A2921E934F /* Pods-iLevel */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 13.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			minimizedProjectReferenceProxies = 0;
+			productRefGroup = E9943F50C7B4218009426F51916B5F29 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4EB168A830EFA6136FA93357D1F1511A /* CocoaMQTT */,
+				B017CC75E2704C686AA0A2203247D9C7 /* MqttCocoaAsyncSocket */,
+				D03E9E28C0CDF7AC5C210E7AA23852F4 /* Pods-iLevel */,
+				0334DFA5A8C6033348D1E1C90C3850B2 /* Pods-iLevel-iLevelUITests */,
+				6EDDF93FADBA4663FE930A636D2B9863 /* Pods-iLevelTests */,
+				CC2B1DADA296FECDFA364A1F89C81BDE /* PushNotifications */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5B2A12EE2AF8D642D1C85F535487C0A6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		64DFACAEA2330A63C088E945CCCB133C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		81A35C84E95F0BFAA75173DF0E149C40 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ABA1280306A476B8C2D3B73C1BD72A5D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AFB6AAEFF7432855C66857CEC2B236CC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E6A1DE4094DF65BFE713D1EA0CA14CC6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6B30523F241C7F61615F14E8DE5DFF66 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5064C0DB6C38A3B0A25902360B519F33 /* Pods-iLevelTests-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6FBE4DA41E9F6D4394125C3D91B57C93 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B8EE3FEC8A315898CD8F8D564AC3D5EE /* Pods-iLevel-iLevelUITests-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		87F127E49B70D277D2A2432CA8BEFB50 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3968D2BB221FD5E8C4E181B25E08FDBC /* MGCDAsyncSocket.m in Sources */,
+				0E5FDD85C9B370379EDE19E83F749194 /* MGCDAsyncUdpSocket.m in Sources */,
+				A5BCE1B8D95150F504E8E59179820E84 /* MqttCocoaAsyncSocket-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		98100A583E05F5618F95BFFECAAE1298 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C08F75DCA50BC3207C37EEECD6529384 /* Array+CalculateMD5Hash.swift in Sources */,
+				9532ABD4F3A9CE6ADC12977A15E4CD57 /* AuthData.swift in Sources */,
+				0777B12A121ABCEA7ED8977BEE9E2AD1 /* BeamsTokenProvider.swift in Sources */,
+				E334A1CA430D6C8BBCF13EE867E0BE95 /* Constants.swift in Sources */,
+				66F92B22981F85ADB7D5D159DA74D96C /* Device.swift in Sources */,
+				8F03432D997CC9FEF47D6C4E74B6C422 /* DeviceStateStore.swift in Sources */,
+				8A57A1A2D37C1DA93638535F277BB87F /* DeviceTokenHelper.swift in Sources */,
+				8CC03B7AB5641F8C5822EDB5E0EF4F6D /* Encodable+Encode.swift in Sources */,
+				D0134D2AFBD60ED3DF66057E3E5F1A69 /* EventTypeHandler.swift in Sources */,
+				9632A081E09F391E6F0596B44A78E972 /* FeatureFlags.swift in Sources */,
+				4A298E16043D9C42611EE0A9DAF87496 /* HTTPMethod.swift in Sources */,
+				F1E00C3D3E759245CCFA4BCBBDEB6659 /* InstanceId.swift in Sources */,
+				A1DAE94434383475D04185D82C490254 /* Interests.swift in Sources */,
+				417BC53582FC8CA32DA773AC4C719888 /* InterestValidationError.swift in Sources */,
+				453CF7655BEB9E87CA57D0AFE9EBD8E1 /* MD5.swift in Sources */,
+				B65EB61BD9202A367DB243575EE2F021 /* Metadata.swift in Sources */,
+				89716B83422AD52F8881682E9FE38AF6 /* MultipleInvalidInterestsError.swift in Sources */,
+				E2BEA462FA8610B0287E2CA6E7080068 /* NetworkService.swift in Sources */,
+				D518032F593AEB051F2C8CFC2486F69D /* PersistenceConstants.swift in Sources */,
+				1C30ABEB7C9E5D229BD7CA33CC44AB75 /* PropertyListReadable.swift in Sources */,
+				D5E201FD4C92C00FF87D8A1AB5F04816 /* PublishId.swift in Sources */,
+				D54DC9991515017A1D00ED011CD8911A /* PusherAlreadyRegisteredError.swift in Sources */,
+				F771D1D5FC5D75CDF00C71DE7153B8BF /* PushNotifications.swift in Sources */,
+				C726918F276CAABECDDEC1DAB3168715 /* PushNotifications-dummy.m in Sources */,
+				98A4A2B3470C787DEE7D80087863F3E5 /* PushNotificationsAPIError.swift in Sources */,
+				575C67219CCE31CA294E9DDC8B88F731 /* PushNotificationsError.swift in Sources */,
+				C9A0845FEE86B21D84EFA230E17033E4 /* PushNotificationsNetworkable.swift in Sources */,
+				07D12A417621097A274A703C4BF8AC93 /* PushNotificationsStatic.swift in Sources */,
+				FB3F0C7536E98083688818D714726226 /* Reason.swift in Sources */,
+				6E7E0BD3022E3490E8FEE7C01E2AEFF4 /* Register.swift in Sources */,
+				D3C793F36B31C288320376F48E23BFCE /* RemoteNotificationType.swift in Sources */,
+				EA88032025495C400BE8C248A8C8D061 /* ReportEventType.swift in Sources */,
+				95AFDF146F8C5F15CAE67C96038DE0A2 /* RetryStrategy.swift in Sources */,
+				543BFBA819D99F4976F1AA438B398691 /* SDK.swift in Sources */,
+				42DA112E634B352777905DC509556220 /* ServerSyncEvent.swift in Sources */,
+				800F4297BEFF678729A6D7EFA7E299A6 /* ServerSyncEventHandler.swift in Sources */,
+				AE61998AB4C06874FA2A3ADB4EBC9E7B /* ServerSyncJob.swift in Sources */,
+				0FE914BF592BEEE38C5CCE13F03E5427 /* ServerSyncJobStore.swift in Sources */,
+				28374C407FD965E968601419A1CA3012 /* ServerSyncProcessHandler.swift in Sources */,
+				8EF854641697A3E76B8F654D80A6A0F3 /* String+HexStringToData.swift in Sources */,
+				624C6267D857D27F84BA0D68C5CAD2A5 /* SystemVersion.swift in Sources */,
+				73A015D28EC6AEEE4D8F8DCDB9BB5604 /* Token.swift in Sources */,
+				69E52FE83F0FA54F9982D205A373CD94 /* TokenProvider.swift in Sources */,
+				D09343AB34403A9CF842DA3C0D54C05F /* URL+NetworkService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A73B9A1D7A255349A15944D378F616F1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				83EEBF8C034685403F8E5E6DB80135F3 /* CocoaMQTT.swift in Sources */,
+				25ADA4C85B21C94332DB940F85A54594 /* CocoaMQTT-dummy.m in Sources */,
+				0EBEB199E82271CDA506C6C7801CE010 /* CocoaMQTT5.swift in Sources */,
+				12E561C968C493A4306654826E39B9CF /* CocoaMQTT5Message.swift in Sources */,
+				BA7081956B4EEEFC84F21F775ED93673 /* CocoaMQTTDeliver.swift in Sources */,
+				43C11F869CDEE1EBC067AA9664256CBD /* CocoaMQTTLogger.swift in Sources */,
+				B16D68CB8C8FA7E6CF82C2E41C913CF2 /* CocoaMQTTMessage.swift in Sources */,
+				D04F3AD9FF887DEB4D65FB1F7260DD50 /* CocoaMQTTProperty.swift in Sources */,
+				826CFB3EC9FA64D50CF2EBBA1AE674B7 /* CocoaMQTTReader.swift in Sources */,
+				DC28646CF4E50A0BB534E1BDB4D083B5 /* CocoaMQTTReasonCode.swift in Sources */,
+				218D455F69E0B56721C357705EA9BEB5 /* CocoaMQTTSocket.swift in Sources */,
+				B76EFD397311C9CDACF1738B90BD12BE /* CocoaMQTTStorage.swift in Sources */,
+				3D77CCB387DB9B34FE8AFE3037E24DF7 /* CocoaMQTTTimer.swift in Sources */,
+				7FCCA42B3E97F213037FB6FE7414B7AB /* CocoaMQTTTypes.swift in Sources */,
+				8731A33E6471BBDC09182C320F64668C /* Frame.swift in Sources */,
+				E99D98B3AB1996A44E6A4ED744409419 /* FrameAuth.swift in Sources */,
+				CE7083949B644D1E56FFB08BE9B14100 /* FrameConnAck.swift in Sources */,
+				B2C7C25A29B74BCB0066009106CCE8BE /* FrameConnect.swift in Sources */,
+				DCC7B8379DB52B1D155CB6903341DFD7 /* FrameDisconnect.swift in Sources */,
+				66F6497DB0C4BF7727D3EF3ABE8E1F17 /* FramePingReq.swift in Sources */,
+				3E8DD9B362FF01BDAA87C447C3EB6DB5 /* FramePingResp.swift in Sources */,
+				7ECDE6DED9F75459768AF1AC3E2A112D /* FramePubAck.swift in Sources */,
+				661E8D6A45CD99486DDF4734016900EF /* FramePubComp.swift in Sources */,
+				3A04C81E6FB8BA6563D71CEE177FDD91 /* FramePublish.swift in Sources */,
+				8269FFF5638D3DC728AA616A3F750644 /* FramePubRec.swift in Sources */,
+				2B8DBDD28E471C0714D8DAB90477DFB1 /* FramePubRel.swift in Sources */,
+				009723EFF10B8CB53693974A02E56545 /* FrameSubAck.swift in Sources */,
+				6E4FFBA8259001DFE516D1E51FD3AB24 /* FrameSubscribe.swift in Sources */,
+				E8D0DF004430595EE507E4AF6BA48784 /* FrameUnsubAck.swift in Sources */,
+				2972F002C0DF99255B64F56FDAB8095A /* FrameUnsubscribe.swift in Sources */,
+				6FEB9C893C39CC54B6CE7FC8A969BEFF /* MqttAuthProperties.swift in Sources */,
+				88E0EB005CD502E31861DE7C6295B492 /* MqttConnectProperties.swift in Sources */,
+				9C1B515128DB8DC9D6151960B8DAB807 /* MqttDecodeConnAck.swift in Sources */,
+				222F354844C0D1B2FAA963465C4C4B2D /* MqttDecodePubAck.swift in Sources */,
+				B9D1B4D9EFB0B12C502F537CB44BCAD4 /* MqttDecodePubComp.swift in Sources */,
+				9CFB78ED37250B9D10D360194937DC80 /* MqttDecodePublish.swift in Sources */,
+				320BA57669BC58B6B6557AFADAC739EE /* MqttDecodePubRec.swift in Sources */,
+				39BE86E8C70346C255C443AF56E56B21 /* MqttDecodePubRel.swift in Sources */,
+				990C88F5D5EEEBA188D47A281B2EE767 /* MqttDecodeSubAck.swift in Sources */,
+				7E42875A822FD94370D895858A5FA1C7 /* MqttDecodeUnsubAck.swift in Sources */,
+				7B12E173526F18E63C072EBF9A55DC6F /* MqttPublishProperties.swift in Sources */,
+				6FBA586BFBEDC937AD367ABE22CB3A21 /* MqttSubscription.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A9FBC5B370F29CC0C11AFB2C6DB820A9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BDB13ABF229AB5844657C237E95169A4 /* Pods-iLevel-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		43BDD3E3F16B6C38BEA8154655927C09 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = MqttCocoaAsyncSocket;
+			target = B017CC75E2704C686AA0A2203247D9C7 /* MqttCocoaAsyncSocket */;
+			targetProxy = 34EDE6121D9C65438FA624927A3A9854 /* PBXContainerItemProxy */;
+		};
+		5608C983BF55A18C34CA1F52378FCC00 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = MqttCocoaAsyncSocket;
+			target = B017CC75E2704C686AA0A2203247D9C7 /* MqttCocoaAsyncSocket */;
+			targetProxy = 16592CC58A142FF81DFDF1278A8F8503 /* PBXContainerItemProxy */;
+		};
+		64A491D2EABA1F8315B04D245A103357 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Pods-iLevel";
+			target = D03E9E28C0CDF7AC5C210E7AA23852F4 /* Pods-iLevel */;
+			targetProxy = 2B3032077967D65FCFC1ADC85553DFAE /* PBXContainerItemProxy */;
+		};
+		68D6FEF26DE7A58E35F081A88DB6A659 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = PushNotifications;
+			target = CC2B1DADA296FECDFA364A1F89C81BDE /* PushNotifications */;
+			targetProxy = 380520126370931F701AB7EEBAF5F0A7 /* PBXContainerItemProxy */;
+		};
+		94F0C87FE3F90843FBB1B792A4FAE169 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = MqttCocoaAsyncSocket;
+			target = B017CC75E2704C686AA0A2203247D9C7 /* MqttCocoaAsyncSocket */;
+			targetProxy = C55E9872D8F17695B6E361C690A1E80B /* PBXContainerItemProxy */;
+		};
+		A6E0C5C9E5E707BAE7459BF5C3136C81 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = CocoaMQTT;
+			target = 4EB168A830EFA6136FA93357D1F1511A /* CocoaMQTT */;
+			targetProxy = F95EBC0A92B04ED526D5F998D1CC8DAE /* PBXContainerItemProxy */;
+		};
+		BD1005A903D582652214F534A02E4965 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = PushNotifications;
+			target = CC2B1DADA296FECDFA364A1F89C81BDE /* PushNotifications */;
+			targetProxy = 3AE4A6ACE9FFA5F468C4252F349E387D /* PBXContainerItemProxy */;
+		};
+		EB468D2E79398B5A36EE20386BDF46B6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = CocoaMQTT;
+			target = 4EB168A830EFA6136FA93357D1F1511A /* CocoaMQTT */;
+			targetProxy = 925B5EF43C37FCD499AB73D17A303C95 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		104D20C88289A5B5EE19A3945BA560D4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C51FFC101A8CF32B3CCABFE41460E9C8 /* Pods-iLevel-iLevelUITests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-iLevel-iLevelUITests/Pods-iLevel-iLevelUITests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-iLevel-iLevelUITests/Pods-iLevel-iLevelUITests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		11E562F176C512E110769206047C3969 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = CB9E6D0BAB4CFF0F2E24DD1AEFF338F7 /* CocoaMQTT.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/CocoaMQTT/CocoaMQTT-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/CocoaMQTT/CocoaMQTT-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/CocoaMQTT/CocoaMQTT.modulemap";
+				PRODUCT_MODULE_NAME = CocoaMQTT;
+				PRODUCT_NAME = CocoaMQTT;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		44504DC4D0F8A89F2F336DA1A0FAFE3C /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1C329C15B280A459453CCB4033285878 /* Pods-iLevel.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-iLevel/Pods-iLevel-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-iLevel/Pods-iLevel.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		56098FA0A4D16D219C4234349E09FAED /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0F57F088B6BF2D3E383399C5913C6C11 /* Pods-iLevel.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-iLevel/Pods-iLevel-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-iLevel/Pods-iLevel.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		84FDA30BD6FE524F692AE8222B6C7069 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0AEA35DAE1BD187EB1DE2A89E5CB57F8 /* MqttCocoaAsyncSocket.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/MqttCocoaAsyncSocket/MqttCocoaAsyncSocket-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/MqttCocoaAsyncSocket/MqttCocoaAsyncSocket-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/MqttCocoaAsyncSocket/MqttCocoaAsyncSocket.modulemap";
+				PRODUCT_MODULE_NAME = MqttCocoaAsyncSocket;
+				PRODUCT_NAME = MqttCocoaAsyncSocket;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		89589276B20EF8136D1ADB709EE3F20E /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F7AEB7A54A43EE8C2EC99FF4AA5FD563 /* MqttCocoaAsyncSocket.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/MqttCocoaAsyncSocket/MqttCocoaAsyncSocket-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/MqttCocoaAsyncSocket/MqttCocoaAsyncSocket-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/MqttCocoaAsyncSocket/MqttCocoaAsyncSocket.modulemap";
+				PRODUCT_MODULE_NAME = MqttCocoaAsyncSocket;
+				PRODUCT_NAME = MqttCocoaAsyncSocket;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		8A1DA6EC7E68ED7CDD6D33204D5B4FB1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 75E8BCF184FEEC68A9AD35DF63F0AAE2 /* CocoaMQTT.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/CocoaMQTT/CocoaMQTT-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/CocoaMQTT/CocoaMQTT-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/CocoaMQTT/CocoaMQTT.modulemap";
+				PRODUCT_MODULE_NAME = CocoaMQTT;
+				PRODUCT_NAME = CocoaMQTT;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		92486E5E72E54FAF60E1A7D022C21B10 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.4;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		934ED2B84836A780113D1F63484628B2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.4;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		A33270B6B16C96041E402BFBFD381E79 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5E375844B0117743F1CEDD8ADD5138D2 /* PushNotifications.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/PushNotifications/PushNotifications-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/PushNotifications/PushNotifications-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/PushNotifications/PushNotifications.modulemap";
+				PRODUCT_MODULE_NAME = PushNotifications;
+				PRODUCT_NAME = PushNotifications;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		A5B94CEC98DBC4354854A35EF7B4CDF8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 970816531421AE1CCCF1B991DD762100 /* PushNotifications.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/PushNotifications/PushNotifications-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/PushNotifications/PushNotifications-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/PushNotifications/PushNotifications.modulemap";
+				PRODUCT_MODULE_NAME = PushNotifications;
+				PRODUCT_NAME = PushNotifications;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		BFF930EB4F944B37D48CD2D920B6F83C /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4207B698828F6FC2CD021457AACE64C6 /* Pods-iLevel-iLevelUITests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-iLevel-iLevelUITests/Pods-iLevel-iLevelUITests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-iLevel-iLevelUITests/Pods-iLevel-iLevelUITests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		D74CDAAB53F0FC29927DCFF371DF656F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D141C2B3B2373B21B9BA96A73A1110F7 /* Pods-iLevelTests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-iLevelTests/Pods-iLevelTests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-iLevelTests/Pods-iLevelTests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		F59CE63FA95E6CE8358E039335EE6E23 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = EEA3565FFF3C49B4B65CF649C33899D7 /* Pods-iLevelTests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-iLevelTests/Pods-iLevelTests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-iLevelTests/Pods-iLevelTests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1AB148DB220CB95B75A8453EE04EE4CF /* Build configuration list for PBXNativeTarget "MqttCocoaAsyncSocket" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				84FDA30BD6FE524F692AE8222B6C7069 /* Debug */,
+				89589276B20EF8136D1ADB709EE3F20E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		212A91229EF7359BBD8D7D04C466AF33 /* Build configuration list for PBXNativeTarget "Pods-iLevel-iLevelUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				104D20C88289A5B5EE19A3945BA560D4 /* Debug */,
+				BFF930EB4F944B37D48CD2D920B6F83C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		347DE34ADE96AEDFAEE095DC0B5A1482 /* Build configuration list for PBXNativeTarget "Pods-iLevel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				56098FA0A4D16D219C4234349E09FAED /* Debug */,
+				44504DC4D0F8A89F2F336DA1A0FAFE3C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3ABDDB4167E34C01CB195655EEA9379C /* Build configuration list for PBXNativeTarget "CocoaMQTT" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				11E562F176C512E110769206047C3969 /* Debug */,
+				8A1DA6EC7E68ED7CDD6D33204D5B4FB1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				934ED2B84836A780113D1F63484628B2 /* Debug */,
+				92486E5E72E54FAF60E1A7D022C21B10 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4C5E00DF8366F5C1E2C483FB92A92EF9 /* Build configuration list for PBXNativeTarget "Pods-iLevelTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D74CDAAB53F0FC29927DCFF371DF656F /* Debug */,
+				F59CE63FA95E6CE8358E039335EE6E23 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BBF1A8F0E46DE8E9FDE367BDF1606615 /* Build configuration list for PBXNativeTarget "PushNotifications" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A5B94CEC98DBC4354854A35EF7B4CDF8 /* Debug */,
+				A33270B6B16C96041E402BFBFD381E79 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}
